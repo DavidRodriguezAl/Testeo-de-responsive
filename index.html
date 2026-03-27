@@ -8,6 +8,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open Sans">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="./style/style.css">
 <style>
 h1,h2,h3,h4,h5,h6 {font-family: "Oswald"}
 body {font-family: "Open Sans"}
@@ -38,11 +39,11 @@ and is wrapped around the whole page content, except for the footer in this exam
 
   <!-- Image header -->
   <header class="w3-display-container w3-wide" id="home">
-    <img class="w3-image" src="/w3images/jane.jpg" alt="Fashion Blog" width="1600" height="1060">
+    <img class="bannerImg" src="./img/league of legends banner.jpg" alt="Banner League of legends" width="1600" height="1060">
     <div class="w3-display-left w3-padding-large">
       <h1 class="w3-text-white">Jane's</h1>
-      <h1 class="w3-jumbo w3-text-white w3-hide-small"><b>FASHION BLOG</b></h1>
-      <h6><button class="w3-button w3-white w3-padding-large w3-large w3-opacity w3-hover-opacity-off" onclick="document.getElementById('subscribe').style.display='block'">SUBSCRIBE</button></h6>
+      <h1 class="w3-jumbo w3-text-white w3-hide-small"><b>LEAGUE OF LEGENDS</b></h1>
+      <h6><button class="w3-button w3-white w3-padding-large w3-large w3-opacity w3-hover-opacity-off" onclick="document.getElementById('subscribe').style.display='block'">CANAL</button></h6>
     </div>
   </header>
 
@@ -55,26 +56,25 @@ and is wrapped around the whole page content, except for the footer in this exam
       <!-- Blog entry -->
       <div class="w3-container w3-white w3-margin w3-padding-large">
         <div class="w3-center">
-          <h3>TITLE HEADING</h3>
-          <h5>Title description, <span class="w3-opacity">May 2, 2016</span></h5>
+          <h3>HISTORIA</h3>
+          <h5>Historia del juego, <span class="w3-opacity">2005 - 2009</span></h5>
         </div>
 
         <div class="w3-justify">
-          <img src="/w3images/girl_hat.jpg" alt="Girl Hat" style="width:100%" class="w3-padding-16">
-          <p><strong>More Hats!</strong> I am crazy about hats these days. Some text about this blog entry. Fashion fashion and mauris neque quam, fermentum ut nisl vitae, convallis maximus nisl. Sed mattis nunc id lorem euismod placerat. Vivamus porttitor
-            magna enim, ac accumsan tortor cursus at. Phasellus sed ultricies mi non congue ullam corper. Praesent tincidunt sedtellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida diam non fringilla.</p>
-          <p>Sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.</p>
-          <p class="w3-left"><button class="w3-button w3-white w3-border" onclick="likeFunction(this)"><b><i class="fa fa-thumbs-up"></i> Like</b></button></p>
-          <p class="w3-right"><button class="w3-button w3-black" onclick="myFunction('demo1')" id="myBtn"><b>Replies  </b> <span class="w3-tag w3-white">1</span></button></p>
+          <img src="/img/logo.jpg" alt="Logo" class="w3-padding-16">
+          <p><strong>Los origenes: </strong> Todo comenzó con un mod. La idea de League of Legends surgió cuando Steve "Guinsoo" Feak, desarrollador del famoso mod Defense of the Ancients (DotA) para Warcraft III, y Steve "Pendragon" Mescon, su administrador, se reunieron con el naciente estudio Riot Games en 2005. Los fundadores de Riot, Brandon Beck y Marc Merill, querían crear un sucesor espiritual independiente de DotA, un juego que tuviera el mismo espíritu competitivo pero con mayor pulido, accesibilidad y soporte profesional</p>
+          <p>Beck y Merill organizaron un torneo de DotA para estudiantes de la Universidad del Sur de California, donde conocieron a Jeff Jew, quien más tarde se convertiría en productor del juego. Así fue tomando forma el equipo fundacional de lo que sería LoL.</p>
+          <p class="w3-left"><button class="w3-button w3-white w3-border" onclick="likeFunction(this)"><b><i class="fa fa-thumbs-up"></i> Me gusta!</b></button></p>
+          <p class="w3-right"><button class="w3-button w3-black" onclick="myFunction('demo1')" id="myBtn"><b>Compartir  </b> <span class="w3-tag w3-white">1</span></button></p>
           <p class="w3-clear"></p>
           <div class="w3-row w3-margin-bottom" id="demo1" style="display:none">
             <hr>
               <div class="w3-col l2 m3">
-                <img src="/w3images/avatar_smoke.jpg" style="width:90px;">
+                <img src="/img/avatar1.jpg" style="width:90px;">
               </div>
               <div class="w3-col l10 m9">
-                <h4>George <span class="w3-opacity w3-medium">May 3, 2015, 6:32 PM</span></h4>
-                <p>Great blog post! Following</p>
+                <h4>Cristian <span class="w3-opacity w3-medium">May 3, 2026, 6:32 PM</span></h4>
+                <p>Gran Post! Te sigo!</p>
               </div>
           </div>
         </div>
@@ -84,17 +84,16 @@ and is wrapped around the whole page content, except for the footer in this exam
       <!-- Blog entry -->
       <div class="w3-container w3-white w3-margin w3-padding-large">
         <div class="w3-center">
-          <h3>TITLE HEADING</h3>
-          <h5>Title description, <span class="w3-opacity">April 23, 2016</span></h5>
+          <h3>Lanzamiento y Primeros Años</h3>
+          <h5>Lanzamiento, <span class="w3-opacity">Octubre 07, 2008</span></h5>
         </div>
 
         <div class="w3-justify">
-          <img src="/w3images/man_hat.jpg" alt="Men in Hats" style="width:100%" class="w3-padding-16">
-          <p><strong>Hats!</strong> The trend this summer is hats for men!</p>
-          <p>Some text about this blog entry. Fashion fashion and mauris neque quam, fermentum ut nisl vitae, convallis maximus nisl. Sed mattis nunc id lorem euismod placerat. Vivamus porttitor magna enim, ac accumsan tortor cursus at. Phasellus sed ultricies
-            mi non congue ullam corper. Praesent tincidunt sedtellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida diam non fringilla.</p>
-          <p class="w3-left"><button class="w3-button w3-white w3-border" onclick="likeFunction(this)"><b><i class="fa fa-thumbs-up"></i> Like</b></button></p>
-          <p class="w3-right"><button class="w3-button w3-black" onclick="myFunction('demo2')"><b>Replies  </b> <span class="w3-tag w3-white">2</span></button></p>
+          <img src="./img/lore.jpg" alt="Lore" style="width:100%" class="w3-padding-16">
+          <p><strong>League of Legends</strong> fue anunciado oficialmente el 7 de octubre de 2008</p>
+          <p>La beta cerrada arrancó en abril de 2009 con 17 campeones disponibles, y Riot duplicó ese número antes del lanzamiento oficial. El juego salió al público en Norteamérica el 27 de octubre de 2009, completamente gratuito, monetizándose mediante cosméticos y personalizaciones.</p>
+          <p class="w3-left"><button class="w3-button w3-white w3-border" onclick="likeFunction(this)"><b><i class="fa fa-thumbs-up"></i> Me gusta!</b></button></p>
+          <p class="w3-right"><button class="w3-button w3-black" onclick="myFunction('demo2')"><b>Compartir  </b> <span class="w3-tag w3-white">2</span></button></p>
           <p class="w3-clear"></p>
           
           <!-- Example of comment field -->
@@ -102,20 +101,20 @@ and is wrapped around the whole page content, except for the footer in this exam
             <div class="w3-row">
               <hr>
               <div class="w3-col l2 m3">
-                <img src="/w3images/girl_train.jpg" style="width:90px;">
+                <img src="./img/avatar2.jpg" style="width:90px;">
               </div>
               <div class="w3-col l10 m9">
-                <h4>Amber <span class="w3-opacity w3-medium">April 26, 2015, 10:52 PM</span></h4>
-                <p>Love your blog page! Simply the best! Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><br>
+                <h4>Diana <span class="w3-opacity w3-medium">April 26, 2026, 10:52 PM</span></h4>
+                <p>Es un juego bien divertido y complejo en el que cualquiera puede mejorar y sacarle provecho. Es un juego estratégico</p><br>
               </div>
             </div>
             <div class="w3-row w3-margin-bottom">
               <div class="w3-col l2 m3">
-                <img src="/w3images/girl.jpg" style="width:90px;">
+                <img src="./img/avatar3.jpg" style="width:90px;">
               </div>
               <div class="w3-col l10 m9">
                 <h4>Angie <span class="w3-opacity w3-medium">April 23, 2015, 9:12 PM</span></h4>
-                <p>Love hats!!</p>
+                <p>Me encanta!!</p>
               </div>
             </div>
           </div>
@@ -125,17 +124,16 @@ and is wrapped around the whole page content, except for the footer in this exam
       <!-- Blog entry -->
       <div class="w3-container w3-white w3-margin w3-padding-large">
         <div class="w3-center">
-          <h3>TITLE HEADING</h3>
-          <h5>Title description, <span class="w3-opacity">April 7, 2016</span></h5>
+          <h3>El Lore: El Mundo de Runaterra</h3>
+          <h5>Runaterra, <span class="w3-opacity">Abril 7, 2009</span></h5>
         </div>
 
         <div class="w3-justify">
-          <img src="/w3images/runway.jpg" alt="Runway" style="width:100%" class="w3-padding-16">
-          <p><strong>Dont miss!</strong> The runway in New York City this weekend is gonna be legendary!</p>
-          <p>Some text about this blog entry. Fashion fashion and mauris neque quam, fermentum ut nisl vitae, convallis maximus nisl. Sed mattis nunc id lorem euismod placerat. Vivamus porttitor magna enim, ac accumsan tortor cursus at. Phasellus sed ultricies
-            mi non congue ullam corper. Praesent tincidunt sedtellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida diam non fringilla.</p>
-          <p class="w3-left"><button class="w3-button w3-white w3-border" onclick="likeFunction(this)"><b><i class="fa fa-thumbs-up"></i> Like</b></button></p>
-          <p class="w3-right"><button class="w3-button w3-black" onclick="myFunction('demo3')"><b>Replies  </b> <span class="w3-tag w3-white">3</span></button></p>
+          <img src="/img/lore2.jpg" alt="Runway" style="width:100%" class="w3-padding-16">
+          <p><strong>El universo narrativo</strong> del juego se desarrolla en Runaterra, un mundo rico en regiones, civilizaciones y conflictos. La historia interna del lore comienza incluso antes de la creación del mundo, con entidades cósmicas como Aurelion Sol y Bardo, dos de los seres más antiguos del universo. Más adelante surgieron las grandes civilizaciones, guerras contra el Vacío (una fuerza destructora interdimensional), y conflictos entre regiones como Demacia, Noxus, Piltover, Freljord y muchas más.</p>
+          <p>Inicialmente, el lore giraba en torno al Instituto de la Guerra, donde los campeones competían en duelos para evitar conflictos bélicos a gran escala. Con el tiempo, Riot renovó completamente la narrativa para darle a cada campeón una historia individual más profunda y conectada al mundo de Runaterra.</p>
+          <p class="w3-left"><button class="w3-button w3-white w3-border" onclick="likeFunction(this)"><b><i class="fa fa-thumbs-up"></i> Me gusta!</b></button></p>
+          <p class="w3-right"><button class="w3-button w3-black" onclick="myFunction('demo3')"><b>Compartir  </b> <span class="w3-tag w3-white">3</span></button></p>
           <p class="w3-clear"></p>
           
           <!-- Example of comment field -->
@@ -143,29 +141,29 @@ and is wrapped around the whole page content, except for the footer in this exam
             <hr>
             <div class="w3-row w3-margin-bottom">
               <div class="w3-col l2 m3">
-                <img src="/w3images/girl_mountain.jpg" style="width:90px;">
+                <img src="/img/avatar4.jpg" style="width:90px;">
               </div>
               <div class="w3-col l10 m9">
-                <h4>Jane <span class="w3-opacity w3-medium">April 10, 2015, 7:22 PM</span></h4>
-                <p>That was a great runway show! Thanks for everything.</p>
+                <h4>Jane <span class="w3-opacity w3-medium">April 10, 2026, 7:22 PM</span></h4>
+                <p>Llevo 10 años jugando y nunca me he arrepentido. Los gráficos y la jugabilidad mejoran con cada actualización.¡El mejor juego competitivo que existe!</p>
               </div>
             </div>
             <div class="w3-row w3-margin-bottom">
               <div class="w3-col l2 m3">
-                <img src="/w3images/boy.jpg" style="width:90px;">
+                <img src="/img/avatar5.jpg" style="width:90px;">
               </div>
               <div class="w3-col l10 m9">
-                <h4>John <span class="w3-opacity w3-medium">April 8, 2015, 10:32 PM</span></h4>
-                <p>Keep up the GREAT work! I am cheering for you!! Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
+                <h4>John <span class="w3-opacity w3-medium">April 8, 2026, 10:32 PM</span></h4>
+                <p>El juego es entretenido pero la comunidad es muy tóxica. Me banearon la cuenta sin razón aparente. Necesitan mejorar el sistema de reportes urgente.</p>
               </div>
             </div>
             <div class="w3-row w3-margin-bottom">
               <div class="w3-col l2 m3">
-                <img src="/w3images/girl_hood.jpg" style="width:90px;">
+                <img src="/img/avatar6.jpg" style="width:90px;">
               </div>
               <div class="w3-col l10 m9">
-                <h4>Anja <span class="w3-opacity w3-medium">April 7, 2015, 9:12 PM</span></h4>
-                <p>Cant wait for the runway to start!</p>
+                <h4>Anja <span class="w3-opacity w3-medium">April 7, 2026, 9:12 PM</span></h4>
+                <p>Desde Bogotá juego con buena conexión sin problemas de lag. Los nuevos campeones tienen diseños increíbles y lore profundo. Solo le falta más soporte para servidores en Latinoamérica.</p>
               </div>
             </div>
           </div>
@@ -179,10 +177,10 @@ and is wrapped around the whole page content, except for the footer in this exam
     <div class="w3-col l4">
       <!-- About Card -->
       <div class="w3-white w3-margin">
-        <img src="/w3images/avatar_girl2.jpg" alt="Jane" style="width:100%" class="w3-grayscale">
+        <img src="/img/avatar7.jpg" alt="Jane" style="width:100%" class="w3-grayscale">
         <div class="w3-container w3-black">
-          <h4>My Name</h4>
-          <p>Just me, myself and I, exploring the universe of uknownment. I have a heart of love and a interest of lorem ipsum and mauris neque quam blog. I want to share my world with you.</p>
+          <h4>ArcaneFan_2025</h4>
+          <p>Después de ver Arcane en Netflix me enganché totalmente con el juego. Jinx y Vi son mis campeones favoritos sin duda alguna. Riot Games sabe cómo construir un universo increíble.</p>
         </div>
       </div>
       <hr>
@@ -190,32 +188,32 @@ and is wrapped around the whole page content, except for the footer in this exam
       <!-- Posts -->
       <div class="w3-white w3-margin">
         <div class="w3-container w3-padding w3-black">
-          <h4>Popular Posts</h4>
+          <h4>Post Populares</h4>
         </div>
         <ul class="w3-ul w3-hoverable w3-white">
           <li class="w3-padding-16">
-            <img src="/w3images/avatar_smoke.jpg" alt="Image" class="w3-left w3-margin-right" style="width:50px">
-            <span class="w3-large">Denim</span>
+            <img src="/img/post1.jpg" alt="Image" class="w3-left w3-margin-right" style="width:50px">
+            <span class="w3-large">El campeón que NADIE usa y que puede llevarte a Diamante</span>
             <br>
-            <span>Sed mattis nunc</span>
+            <span>Por Titus</span>
           </li>
           <li class="w3-padding-16">
-            <img src="/w3images/bandmember.jpg" alt="Image" class="w3-left w3-margin-right" style="width:50px">
-            <span class="w3-large">Sweaters</span>
+            <img src="/img/post2.jpg" alt="Image" class="w3-left w3-margin-right" style="width:50px">
+            <span class="w3-large">¿Por qué Riot Games NUNCA podrá balancear este campeón?</span>
             <br>
-            <span>Praes tinci sed</span>
+            <span>Por Withesnake</span>
           </li>
           <li class="w3-padding-16">
-            <img src="/w3images/workshop.jpg" alt="Image" class="w3-left w3-margin-right" style="width:50px">
-            <span class="w3-large">Workshop</span>
+            <img src="/img/post3.jpg" alt="Image" class="w3-left w3-margin-right" style="width:50px">
+            <span class="w3-large">El secreto que los jugadores de alto ELO no te cuentan</span>
             <br>
-            <span>Ultricies congue</span>
+            <span>Por Piccaso</span>
           </li>
           <li class="w3-padding-16">
-            <img src="/w3images/avatar_smoke.jpg" alt="Image" class="w3-left w3-margin-right w3-sepia" style="width:50px">
-            <span class="w3-large">Trends</span>
+            <img src="/img/post4.jpg" alt="Image" class="w3-left w3-margin-right w3-sepia" style="width:50px">
+            <span class="w3-large">Esto es lo que pasa cuando un Iron juega contra un Challenger</span>
             <br>
-            <span>Lorem ipsum dipsum</span>
+            <span>Por Riotzeddler</span>
           </li>
         </ul>
       </div>
@@ -224,11 +222,11 @@ and is wrapped around the whole page content, except for the footer in this exam
       <!-- Advertising -->
       <div class="w3-white w3-margin">
         <div class="w3-container w3-padding w3-black">
-          <h4>Advertise</h4>
+          <h4>Publicidad</h4>
         </div>
         <div class="w3-container w3-white">
           <div class="w3-container w3-display-container w3-light-grey w3-section" style="height:200px">
-            <span class="w3-display-middle">Your AD Here</span>
+            <span class="w3-display-middle">Pon tu anuncio</span>
           </div>
         </div>
       </div>
@@ -241,11 +239,11 @@ and is wrapped around the whole page content, except for the footer in this exam
         </div>
         <div class="w3-container w3-white">
           <p>
-            <span class="w3-tag w3-black w3-margin-bottom">Fashion</span> <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">New York</span> <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">London</span>
-            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">Hats</span> <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">Norway</span> <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">Sweaters</span>
-            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">Ideas</span> <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">Deals</span> <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">Accessories</span>
-            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">News</span> <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">Clothing</span> <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">Shopping</span>
-            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">Jeans</span> <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">Trends</span>
+            <span class="w3-tag w3-black w3-margin-bottom">#leagueoflegends</span> <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">#lol</span> <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">#leagueoflegendsmemes</span>
+            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">#leagueoflegendscosplay</span> <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">#leagueoflegendsfanart</span> <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">#lolmemes</span>
+            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">#summonersrift</span> <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">#wildrift</span> <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">#leagueoflegendsfunny</span>
+            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">#lolreels</span> <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">#loltrolls</span> <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">#esports</span>
+            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">Jeans</span> <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">#arcane</span>
           </p>
         </div>
       </div>
@@ -254,16 +252,16 @@ and is wrapped around the whole page content, except for the footer in this exam
       <!-- Inspiration -->
       <div class="w3-white w3-margin">
         <div class="w3-container w3-padding w3-black">
-          <h4>Inspiration</h4>
+          <h4>Otros Enlaces</h4>
         </div>
         <div class="w3-row-padding w3-white">
           <div class="w3-col s6">
-            <p><img src="/w3images/jeans.jpg" alt="Jeans" style="width:100%"></p>
-            <p><img src="/w3images/team1.jpg" alt="Jeans" style="width:100%"></p>
+            <p><img src="/img/enlace1.jpg" alt="Jeans" style="width:100%"></p>
+            <p><img src="/img/enlace2.jpg" alt="Jeans" style="width:100%"></p>
           </div>
           <div class="w3-col s6">
-            <p><img src="/w3images/avatar_hat.jpg" alt="Men in Hats" style="width:100%" class="w3-grayscale"></p>
-            <p><img src="/w3images/team4.jpg" alt="Jeans" style="width:100%"></p>
+            <p><img src="/img/enlace3.jpg" alt="Men in Hats" style="width:100%" class="w3-grayscale"></p>
+            <p><img src="/img/enlace4.jpg" alt="Jeans" style="width:100%"></p>
          </div>
         </div>
       </div>
@@ -271,7 +269,7 @@ and is wrapped around the whole page content, except for the footer in this exam
 
       <div class="w3-white w3-margin">
         <div class="w3-container w3-padding w3-black">
-          <h4>Follow Me</h4>
+          <h4>Sigueme</h4>
         </div>
         <div class="w3-container w3-xlarge w3-padding">
           <i class="fa fa-facebook-official w3-hover-opacity"></i>
@@ -287,12 +285,12 @@ and is wrapped around the whole page content, except for the footer in this exam
       <!-- Subscribe -->
       <div class="w3-white w3-margin">
         <div class="w3-container w3-padding w3-black">
-          <h4>Subscribe</h4>
+          <h4>Suscribete</h4>
         </div>
         <div class="w3-container w3-white">
-          <p>Enter your e-mail below and get notified on the latest blog posts.</p>
-          <p><input class="w3-input w3-border" type="text" placeholder="Enter e-mail" style="width:100%"></p>
-          <p><button type="button" onclick="document.getElementById('subscribe').style.display='block'" class="w3-button w3-block w3-red">Subscribe</button></p>
+          <p>Ingresa tu email para enterarte de las ultimas novedades</p>
+          <p><input class="w3-input w3-border" type="text" placeholder="Ingresa tu correo" style="width:100%"></p>
+          <p><button type="button" onclick="document.getElementById('subscribe').style.display='block'" class="w3-button w3-block w3-red">Suscribete</button></p>
         </div>
       </div>
 
@@ -310,18 +308,17 @@ and is wrapped around the whole page content, except for the footer in this exam
   <div class="w3-modal-content" style="padding:32px">
     <div class="w3-container w3-white">
       <i onclick="document.getElementById('subscribe').style.display='none'" class="fa fa-remove w3-transparent w3-button w3-xlarge w3-right"></i>
-      <h2 class="w3-wide">SUBSCRIBE</h2>
-      <p>Join my mailing list to receive updates on the latest blog posts and other things.</p>
-      <p><input class="w3-input w3-border" type="text" placeholder="Enter e-mail"></p>
-      <button type="button" class="w3-button w3-block w3-padding-large w3-red w3-margin-bottom" onclick="document.getElementById('subscribe').style.display='none'">Subscribe</button>
+      <h2 class="w3-wide">SUSCRIBETE</h2>
+      <p>Ingresa tu correo para recibir noticias actualizadas</p>
+      <p><input class="w3-input w3-border" type="text" placeholder="Ingresa tu correo"></p>
+      <button type="button" class="w3-button w3-block w3-padding-large w3-red w3-margin-bottom" onclick="document.getElementById('subscribe').style.display='none'">Subscribete</button>
     </div>
   </div>
 </div>
 
 <!-- Footer -->
 <footer class="w3-container w3-dark-grey" style="padding:32px">
-  <a href="#" class="w3-button w3-black w3-padding-large w3-margin-bottom"><i class="fa fa-arrow-up w3-margin-right"></i>To the top</a>
-  <p>Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank">w3.css</a></p>
+  <a href="#" class="w3-button w3-black w3-padding-large w3-margin-bottom"><i class="fa fa-arrow-up w3-margin-right"></i>Vuelve al comienzo</a>
 </footer>
 
 <script>
